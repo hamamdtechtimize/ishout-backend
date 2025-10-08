@@ -1,0 +1,14 @@
+# FastAPI and web server
+fastapi
+uvicorn
+python-dotenv
+openai
+langchain
+langchain-openai
+pymongo
+motor
+pydantic
+twilio
+starlette-context
+python-multipart
+colorlog
