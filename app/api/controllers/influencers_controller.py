@@ -1,8 +1,6 @@
-from typing import Dict, Any, Union, Tuple
+from typing import Dict, Any, Tuple
 import json
 import logging
-import re
-from pydantic import BaseModel
 from app.tools.instagram_influencers import search_instagram_influencers
 from app.tools.tiktok_influencers import search_tiktok_influencers
 from app.tools.youtube_influencers import search_youtube_influencers
@@ -225,9 +223,6 @@ async def find_influencers(request_data: Dict[str, Any]):
                         logger.info(f"Model dynamically selected {current_count} influencers within the range {start}-{end} as requested.")
                 else:
                     logger.info(f"Exact count requested: {limit_value}, Retrieved: {current_count} influencers")
-                
-                # Let the AI model/prompt decide how many results to return
-                # We don't manipulate the results - the AI's response determines the count
                     
                 # Create the result item with the original limit value and follower display
                 result_item = {
