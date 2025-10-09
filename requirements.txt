@@ -2,11 +2,19 @@
 fastapi
 uvicorn
 python-dotenv
+
+# OpenAI and LangChain
 openai
 langchain
 langchain-openai
+langchain-community
+langchain-mongodb
+
+# MongoDB
 pymongo
 motor
+
+# Other dependencies
 pydantic
 twilio
 starlette-context
